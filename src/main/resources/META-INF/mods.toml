@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="horror_effects"
+version="1.0.0"
+displayName="HorrorEffects"
+authors="HorrorEffects"
+description='''Multiplayer horror cutscenes with a scripted camera, vignette, and a custom Steve-style NPC.'''
+
+[[dependencies.horror_effects]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.horror_effects]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
