@@ -1,0 +1,10 @@
+HorrorEffects/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── gradle/
+├── src/
+├── build.gradle
+├── gradlew
+├── gradlew.bat
+└── settings.gradle
